@@ -347,6 +347,17 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
       inset-block-start: 40px;
     }
   }
+  @media (min-width: 336px) and (max-width: 620px) {
+    #masthead .header-call-button {
+      inline-size: 170px;
+      block-size: 30px;
+      min-block-size: 30px;
+      gap: 10px;
+      padding-inline: 10px;
+      font-size: 12px;
+    }
+    #masthead .header-call-button__availability { padding-inline-start: 10px; }
+  }
   @media (max-width: 335px) {
     #masthead .header-call-button {
       inset-inline-end: 75px;
@@ -422,7 +433,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     block-size: 56px !important;
   }
   .sticky-phone svg { inline-size: 18px !important; block-size: 18px !important; }
-  .sticky-phone .sticky-phone-status { font-size: 10px !important; line-height: 1 !important; }
+  .sticky-phone .sticky-phone-status { font-size: 0 !important; line-height: 1 !important; }
+  .sticky-phone .sticky-phone-status::after { content: "24h/7"; font: 600 10px/1 "DM Sans", sans-serif; }
   .sticky-phone .sticky-phone-number { position: absolute !important; }
   .sticky-phone .sticky-phone-number {
     font: 500 12px/16px "DM Sans", sans-serif !important;
@@ -724,8 +736,8 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 </ul></div></nav></div></div>		</div>
 					</div>
 			</div>
-			<a class="header-call-button" href="tel:+37060664919" aria-label="+370 606 64 919, 24/7 — skambinti">
-				<span>+370 606 64 919</span><span class="header-call-button__availability">24/7</span>
+			<a class="header-call-button" href="tel:+37060664919" aria-label="+370 606 64 919, 24h/7 — skambinti">
+				<span>+370 606 64 919</span><span class="header-call-button__availability">24h/7</span>
 			</a>
 		</header><!-- #masthead -->
 			<div id="content" class="site-content">
@@ -777,7 +789,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
       <div class="package-slider-controls" aria-label="Paketų navigacija"><button class="package-slider-control" type="button" data-package-direction="previous" aria-label="Ankstesni paketai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"></path></svg></button><button class="package-slider-control" type="button" data-package-direction="next" aria-label="Kiti paketai"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"></path></svg></button></div>
     </div>
   </div>
-  <aside class="package-help" aria-labelledby="package-help-title"><div class="new__wrap package-help__inner"><div><h3 id="package-help-title">Nežinote, nuo ko pradėti?</h3><p>Papasakokite apie savo situaciją. Padėsime suprasti, kokių paslaugų reikia ir kokie būtų artimiausi žingsniai.</p></div><a href="tel:+37060664919">Pasitarti telefonu 24/7</a></div></aside>
+  <aside class="package-help" aria-labelledby="package-help-title"><div class="new__wrap package-help__inner"><div><h3 id="package-help-title">Nežinote, nuo ko pradėti?</h3><p>Papasakokite apie savo situaciją. Padėsime suprasti, kokių paslaugų reikia ir kokie būtų artimiausi žingsniai.</p></div><a href="tel:+37060664919">Pasitarti telefonu 24h/7</a></div></aside>
 </section>
 </div>
 						</div>
