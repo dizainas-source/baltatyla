@@ -322,7 +322,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
   #masthead .header-call-button {
     position: absolute;
     inset-inline-end: max(1.25rem, calc((100% - var(--ast-normal-container-width, 1200px)) / 2 + 18px));
-    inset-block-start: 108px;
+    inset-block-start: 70px;
     z-index: 2; display: inline-flex; align-items: center; justify-content: center; gap: 12px;
     inline-size: 181px; block-size: 32px; min-block-size: 32px; padding-inline: 12px;
     border-radius: 5px; background: #828993; color: #fff;
@@ -358,8 +358,12 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     #masthead .header-call-button__availability { padding-inline-start: 8px; }
   }
   @media (max-width: 620px) {
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) {
+      box-sizing: border-box !important;
+      padding-inline: 40px !important;
+    }
     .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-list {
-      grid-auto-columns: calc(100% - 48px) !important;
+      grid-auto-columns: 100% !important;
       gap: 16px !important;
       scrollbar-width: none !important;
       -ms-overflow-style: none;
@@ -368,11 +372,12 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-slider-controls {
       position: absolute !important;
       inset: 0 !important;
+      block-size: auto !important;
       z-index: 3;
       display: flex !important;
       align-items: center;
       justify-content: space-between;
-      padding-inline: 8px;
+      padding-inline: 0;
       pointer-events: none;
       transform: none !important;
     }
@@ -385,6 +390,110 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
     }
     .new__block-10 > .package-help > .package-help__inner { gap: 20px !important; }
     .new__block-10 > .package-help h3 { margin-block-end: 12px !important; }
+  }
+  @media (min-width: 621px) and (max-width: 1024px) {
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) {
+      box-sizing: border-box !important;
+      inline-size: 100% !important;
+      max-inline-size: 100% !important;
+      min-inline-size: 0 !important;
+      padding-inline: 48px !important;
+    }
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-list {
+      inline-size: 100% !important;
+      gap: 24px !important;
+    }
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-card {
+      flex: 0 0 calc((100% - 24px) / 2) !important;
+    }
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-slider-controls {
+      inset: 0 !important;
+      transform: none !important;
+      align-items: center;
+      padding-inline: 0;
+    }
+  }
+  .sticky-phone {
+    bottom: calc(1.5rem + var(--sticky-phone-cookie-offset, 0px)) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    inline-size: 56px !important;
+    block-size: 56px !important;
+  }
+  .sticky-phone svg { inline-size: 18px !important; block-size: 18px !important; }
+  .sticky-phone .sticky-phone-status { font-size: 10px !important; line-height: 1 !important; }
+  .sticky-phone .sticky-phone-number { position: absolute !important; }
+  .sticky-phone .sticky-phone-number {
+    font: 500 12px/16px "DM Sans", sans-serif !important;
+    letter-spacing: 0 !important;
+  }
+  @media (hover: hover) {
+    .sticky-phone:hover .sticky-phone-number,
+    .sticky-phone:focus-visible .sticky-phone-number { position: static !important; }
+    .sticky-phone:hover,
+    .sticky-phone:focus-visible {
+      inline-size: 178px !important;
+      gap: 8px !important;
+      background: #5f6b7a !important;
+      box-shadow: 0 4px 12px rgba(69,79,94,.22) !important;
+    }
+  }
+  .sticky-phone:active { background: #535f6e !important; transform: translateY(0) !important; }
+  .new__block-10 > .package-help h3 { margin-block-end: 12px !important; }
+  @media (max-width: 620px) {
+    .sticky-phone { bottom: calc(1rem + var(--sticky-phone-cookie-offset, 0px)) !important; }
+  }
+  /* Keep navigation visible at every width, with a deliberate gap from the cards. */
+  .new__block-10 .package-slider:has(.package-list > :nth-child(4)) { overflow: visible !important; }
+  .new__block-10 .package-card h3 { font-size: 24px !important; line-height: 30px !important; }
+  @media (max-width: 620px) {
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) { padding-inline: 48px !important; }
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-slider-control {
+      inline-size: 40px !important; block-size: 40px !important;
+      min-inline-size: 40px !important; min-block-size: 40px !important;
+    }
+  }
+  @media (max-width: 380px) {
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) { padding-inline: 44px !important; }
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-slider-control {
+      inline-size: 36px !important; block-size: 36px !important;
+      min-inline-size: 36px !important; min-block-size: 36px !important;
+    }
+    .new__block-10 .package-card { gap: 8px !important; padding: 18px !important; }
+    .new__block-10 .package-card h3 { min-block-size: auto !important; font-size: 20px !important; line-height: 26px !important; }
+    .new__block-10 .package-card h4 { margin-block-start: 2px !important; padding-block-start: 8px !important; }
+    .new__block-10 .package-card ul { font-size: 12px !important; line-height: 16px !important; }
+    .new__block-10 .package-card li { min-block-size: 24px !important; line-height: 16px !important; }
+    .new__block-10 .package-card li::before { flex-basis: 11px !important; inline-size: 11px !important; margin-inline-end: 7px !important; }
+    .new__block-10 .package-bottom { gap: 10px !important; }
+    .new__block-10 .package-button { white-space: nowrap !important; font-size: 14px !important; line-height: 20px !important; }
+  }
+  @media (min-width: 621px) and (max-width: 1199px) {
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) { padding-inline: 48px !important; }
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-card { flex: 0 0 calc((100% - 24px) / 2) !important; }
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-slider-controls {
+      inset-inline: 0 !important;
+      transform: none !important;
+    }
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-slider-control {
+      inline-size: 40px !important; block-size: 40px !important;
+      min-inline-size: 40px !important; min-block-size: 40px !important;
+    }
+  }
+  @media (min-width: 1200px) {
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) {
+      box-sizing: border-box !important;
+      inline-size: calc(100% + 96px) !important;
+      margin-inline: -48px !important;
+      padding-inline: 48px !important;
+    }
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-list { inline-size: 100% !important; }
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-slider-controls { inset-inline: 0 !important; }
+    .new__block-10 .package-slider:has(.package-list > :nth-child(4)) .package-slider-control {
+      inline-size: 40px !important; block-size: 40px !important;
+      min-inline-size: 40px !important; min-block-size: 40px !important;
+    }
   }
 </style>
 <!-- Google Tag Manager (noscript) -->
@@ -967,8 +1076,21 @@ a)})}loadPlausible("https://plausible.enternet.lt/js/pa-DMpWal0w5KUJ7w6V7W_Jw.js
   const slider = document.querySelector('.package-slider');
   const list = slider?.querySelector('.package-list');
   if (!list || list.children.length <= 3) return;
+  const maxScroll = () => Math.max(0, list.scrollWidth - list.clientWidth);
+  const edgeTolerance = 4;
   slider.querySelectorAll('[data-package-direction]').forEach((button) => {
-    button.addEventListener('click', () => list.scrollBy({ left: (button.dataset.packageDirection === 'next' ? 1 : -1) * list.clientWidth * .9, behavior: 'smooth' }));
+    button.addEventListener('click', () => {
+      const direction = button.dataset.packageDirection;
+      const atStart = list.scrollLeft <= edgeTolerance;
+      const atEnd = list.scrollLeft >= maxScroll() - edgeTolerance;
+      if (direction === 'next' && atEnd) {
+        list.scrollTo({ left: 0, behavior: 'smooth' });
+      } else if (direction === 'previous' && atStart) {
+        list.scrollTo({ left: maxScroll(), behavior: 'smooth' });
+      } else {
+        list.scrollBy({ left: (direction === 'next' ? 1 : -1) * list.clientWidth * .9, behavior: 'smooth' });
+      }
+    });
   });
 })();
-</script><a class="sticky-phone" href="tel:+37060664919" aria-label="Skambinti visą parą, +370 606 64 919"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.4.6 3.7.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.7 21 3 13.3 3 3.8c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.4 0 .8-.3 1.1l-2.2 2.2z"></path></svg><span class="sticky-phone-status">24/7</span><span class="sticky-phone-number">+370 606 64 919</span></a></body></html>
+</script><a class="sticky-phone" href="tel:+37060664919" aria-label="Skambinti visą parą, +370 606 64 919"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.4.6 3.7.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.7 21 3 13.3 3 3.8c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.4 0 .8-.3 1.1l-2.2 2.2z"></path></svg><span class="sticky-phone-status">24/7</span><span class="sticky-phone-number">+370 606 64 919</span></a><script id="sticky-phone-cookie-offset">(() => { const cookies = document.querySelector('#cookies'); if (!cookies) return; const root = document.documentElement; const sync = () => { const style = getComputedStyle(cookies); const rect = cookies.getBoundingClientRect(); const visible = style.display !== 'none' && style.visibility !== 'hidden' && rect.height > 0; const offset = visible ? Math.max(0, Math.ceil(innerHeight - rect.top)) : 0; root.style.setProperty('--sticky-phone-cookie-offset', `${offset}px`); }; const mutationObserver = new MutationObserver(sync); mutationObserver.observe(cookies, { attributes: true, attributeFilter: ['class', 'style'] }); if ('ResizeObserver' in window) new ResizeObserver(sync).observe(cookies); addEventListener('resize', sync, { passive: true }); sync(); })();</script></body></html>
